@@ -24,7 +24,8 @@ These instructions will help you set up a copy of the project on your local mach
 1. Clone the repository:
 
     ```sh
-    git clone https://github.com/yourusername/invoice-manager.git
+    git clone https://github.com/biru-ka2/Invoice-Manager.git
+    
     ```
 
 2. Navigate to the backend directory, install NPM packages, and start the server:
